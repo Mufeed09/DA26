@@ -2,7 +2,7 @@
 # Get current working directory
 getwd()
 # create path relative to project root
-data_path <- "C:\Users\TerryK\Documents\second semester\Data analysis\DataSet_No_Details.csv"
+data_path <- "C:\Users\Mufeed\Downloads\DataSet_No_Details (2).csv"
 #----------------read dataset--------------------------
 df <- read.csv(data_path)
 # Display structure with variable types
